@@ -1,0 +1,21 @@
+{
+  "base_id": "erugo-extra-tnas",
+  "version": "1.0.0",
+  "records": [
+    {
+      "platform": "aarch64",
+      "app_id": "erugo-extra-tnas-arm64",
+      "path": "erugo-extra-tnas_aarch64_1.0.0.tar.gz",
+      "sha256": "b706677c9a6f71a428588ece2620a9dc4bae49054f9b0cadfd0f2dc643448b99"
+    },
+    {
+      "platform": "x86_64",
+      "app_id": "erugo-extra-tnas-x86_64",
+      "path": "erugo-extra-tnas_x86_64_1.0.0.tar.gz",
+      "sha256": "92bcb4aa964e749a5227d32f4f3814445f4c6f7b6914b462cc8cc1756df53ede"
+    }
+  ],
+  "status": "offline_split_package_prepared",
+  "source_archives_untouched": true,
+  "terramaster_submission": false
+}
